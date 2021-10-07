@@ -1,0 +1,3 @@
+1. It is necessary to have Kubernetes configuration written in `~/.kube/config`. See more on `kubectl` configuration [here](https://kubernetes.io/docs/tasks/access-application-cluster/configure-access-multiple-clusters/).
+2. Also note that `generated_configs` directory will be created to store `.json` files with configs from Kubernetes. Those files are overridden when `CommonFactory.create_from_kubernetes(namespace, box_name)` is invoked again. 
+3. User needs to have authentication with service account token that has necessary access to read CRs and secrets from the specified namespace.
