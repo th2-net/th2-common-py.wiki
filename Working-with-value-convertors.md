@@ -27,14 +27,14 @@ If you need an easy way to create instances of the `Message` class or the `RootM
    ``` python
    inner_message = {'InnerMessageField1': 'A',
                     'InnerMessageField2': [
-                                           {'Field1': '1',
-                                            'Field2': '2',
-                                           },
-                                           {
-                                            'Field1': '1',
-                                            'Field2': '2',
-                                           },
-                                          ]
+                        {'Field1': '1',
+                         'Field2': '2',
+                         },
+                        {
+                            'Field1': '1',
+                            'Field2': '2',
+                        },
+                    ]
                     }
    
    my_message_fields = {'Field1': '1',
